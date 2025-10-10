@@ -1,0 +1,25 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Doces da Margarida - Superdelícia",
+      "price": "23.98",
+      "quantidade": "2000",
+      "descricao": "Doce da Margarida para comer com os amigos ou a família"
+    },
+    {
+      "id": "2",
+      "nome": "Morinaga Prime - todos os sabores",
+      "preco": "130.23",
+      "quantidade": "3000",
+      "descricao": "Kit de doces Morinaga que possui todos os sabores"
+    },
+    {
+      "id": "4773",
+      "nome": "TESTE",
+      "descricao": "Descrevendo o produto",
+      "preco": "90.67",
+      "quantidade": "1000"
+    }
+  ]
+}
