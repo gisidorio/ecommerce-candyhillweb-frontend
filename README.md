@@ -1,59 +1,146 @@
-# CandyHillWeb
+# 🎨 CandyHill Web (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.16.
+Aplicação frontend desenvolvida em Angular para consumo da API do sistema de e-commerce CandyHill, com foco em organização, integração com backend e experiência do usuário.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🚀 Sobre o Projeto
+
+O **CandyHill Web** é a interface do usuário do sistema de e-commerce, responsável por consumir a API backend e fornecer uma experiência de navegação intuitiva.
+
+A aplicação permite visualizar produtos, gerenciar o carrinho e interagir com funcionalidades inteligentes baseadas em IA.
+
+---
+
+## 🧠 Diferenciais
+
+* Integração com API REST desenvolvida em .NET
+* Consumo de recomendações inteligentes com uso de IA
+* Organização baseada em boas práticas do Angular
+* Separação de responsabilidades (components, services, models)
+* Código limpo e de fácil manutenção
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* Angular
+* TypeScript
+* RxJS
+* HTML5 / CSS3
+* TailwindCSS (caso esteja usando)
+* Integração com API .NET
+
+---
+
+## 📦 Funcionalidades
+
+* Listagem de produtos
+* Visualização de detalhes do produto
+* Adição de itens ao carrinho
+* Exibição de recomendações inteligentes
+* Comunicação com backend via HTTP
+
+---
+
+## 🔗 Integração com Backend
+
+A aplicação consome a API:
+
+👉 CandyHill API (.NET)
+
+Responsável por:
+
+* Autenticação
+* Gestão de produtos
+* Gestão de pedidos
+* Regras de negócio
+* Integração com IA
+
+---
+
+## 🏗️ Estrutura do Projeto
+
+```id="y3eq3j"
+src/
+ ├── app/
+ │    ├── components/
+ │    ├── services/
+ │    ├── models/
+ │    ├── pages/
+ │    └── shared/
+```
+
+---
+
+## ▶️ Como Executar o Projeto
+
+### 1. Instalar dependências
+
+```bash
+npm install
+```
+
+---
+
+### 2. Rodar a aplicação
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+### 3. Acessar no navegador
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
+## ⚙️ Configuração da API
+
+Verifique o arquivo de ambiente:
+
+```id="9dfm3y"
+environment.ts
 ```
 
-## Building
+Configure a URL da API:
 
-To build the project run:
-
-```bash
-ng build
+```typescript
+export const environment = {
+  apiUrl: 'https://localhost:xxxx'
+};
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## 🎯 Objetivo do Projeto
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Este projeto foi desenvolvido com o objetivo de:
 
-```bash
-ng test
-```
+* Praticar desenvolvimento frontend com Angular
+* Integrar frontend com backend em .NET
+* Aplicar boas práticas de organização de código
+* Demonstrar um sistema completo (Full Stack) em portfólio
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+## 📈 Próximos Passos
 
-```bash
-ng e2e
-```
+* Implementar autenticação (login/logout)
+* Melhorar UI/UX
+* Integração completa com carrinho persistente
+* Deploy em ambiente cloud
+* Melhorar consumo de recomendações com IA
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## 👨‍💻 Autor
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Gabriel Gonçalves Isidorio
+Desenvolvedor .NET
+
+Focado em backend, APIs e arquitetura limpa, com conhecimento em frontend Angular para construção de aplicações completas.
