@@ -1,8 +1,9 @@
 export interface ListarProduto {
     id: number;
     nome: string;
-    preco: string;
+    preco: number;
     quantidade: number;
     descricao?: string;
+    urlImagem: string;
     dataCadastro?: Date; 
 }

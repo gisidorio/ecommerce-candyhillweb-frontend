@@ -4,6 +4,7 @@ import { CommonModule } from '@angular/common';
 import { TemplateRoutingModule } from './template-routing.module';
 import { LayoutComponent } from './layout/layout.component';
 import { ProdutosModule } from '../produtos/produtos.module';
+import { RouterModule } from '@angular/router';
 
 
 @NgModule({

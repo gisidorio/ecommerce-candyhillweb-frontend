@@ -5,7 +5,8 @@ import { CarrinhoComponent } from './componentes/carrinho/carrinho.component';
 const routes: Routes = [
   {
     path: '',
-    component: CarrinhoComponent
+    component: CarrinhoComponent,
+    pathMatch: 'full'
   }
 ];
 

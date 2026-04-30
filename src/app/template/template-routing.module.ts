@@ -9,15 +9,23 @@ const routes: Routes = [
     children: [
       {
         path: 'produto',
-        loadChildren: () => import('../produtos/produtos.module').then(m => m.ProdutosModule)
+        loadChildren: () => import('../produtos/produtos.module').then(m => m.ProdutosModule),
+        pathMatch: 'full'
       },
       {
         path: 'home',
-        loadChildren: () => import('../home/home.module').then(m => m.HomeModule)
+        loadChildren: () => import('../home/home.module').then(m => m.HomeModule),
+        pathMatch: 'full'
       },
       {
         path: 'carrinho',
-        loadChildren: () => import('../carrinho/carrinho.module').then(m => m.CarrinhoModule)
+        loadChildren: () => import('../carrinho/carrinho.module').then(m => m.CarrinhoModule),
+        pathMatch: 'full'
+      },
+      {
+        path: 'checkout',
+        loadChildren: () => import('../checkout/checkout.module').then(m => m.CheckoutModule),
+        pathMatch: 'full'
       }
     ]
   }
